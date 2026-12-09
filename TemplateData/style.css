@@ -1,0 +1,86 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: fixed;
+  background: #7ec8f0;
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#unity-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#unity-canvas {
+  display: block;
+  background: #7ec8f0;
+  touch-action: none;
+}
+
+#loading, #start {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  background: #7ec8f0;
+}
+
+#loading[hidden], #start[hidden] {
+  display: none;
+}
+
+#loading-label, #start-button {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-weight: 700;
+  color: #2a241c;
+}
+
+#loading-label {
+  margin: 0;
+  font-size: 64px;
+}
+
+#track {
+  width: min(70vw, 520px);
+  height: 36px;
+  border-radius: 18px;
+  background: #fff4c2;
+  overflow: hidden;
+  border: 4px solid #ffffff;
+}
+
+#bar {
+  width: 0%;
+  height: 100%;
+  border-radius: 14px;
+  background: #ff4d7a;
+}
+
+#start-button {
+  border: 0;
+  border-radius: 28px;
+  background: #ffe14a;
+  font-size: 52px;
+  padding: 28px 48px;
+  min-width: min(80vw, 640px);
+  min-height: 120px;
+  box-shadow: 0 8px 0 #e2b000;
+  cursor: pointer;
+}
+
+#start-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 4px 0 #e2b000;
+}
