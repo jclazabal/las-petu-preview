@@ -1,0 +1,22 @@
+{
+  "sprites": {
+    "sophia": { "scale": 1, "anchor": [0.5, 1], "shadow": [0.42, 0.07], "headInset": 0.04 },
+    "camila": { "scale": 1, "anchor": [0.5, 1], "shadow": [0.42, 0.07], "headInset": 0.04 },
+    "nubi": { "scale": 0.42, "anchor": [0.5, 0.5], "shadow": [0.2, 0.04], "headInset": 0 },
+    "grisu": { "scale": 0.38, "anchor": [0.5, 0.5], "shadow": [0.2, 0.04], "headInset": 0 },
+    "gallina": { "scale": 0.52, "anchor": [0.5, 0.985], "shadow": [0.7, 0.045], "headInset": 0.02 },
+    "pato": { "scale": 0.48, "anchor": [0.5, 0.985], "shadow": [0.62, 0.045], "headInset": 0.02 },
+    "cerdo": { "scale": 0.6, "anchor": [0.5, 0.985], "shadow": [0.72, 0.045], "headInset": 0.02 },
+    "oveja": { "scale": 0.6, "anchor": [0.5, 0.985], "shadow": [0.7, 0.045], "headInset": 0.02 },
+    "vaca": { "scale": 0.88, "anchor": [0.5, 0.985], "shadow": [0.78, 0.045], "headInset": 0.02 },
+    "caballo": { "scale": 0.85, "anchor": [0.5, 0.985], "shadow": [0.74, 0.045], "headInset": 0.02 },
+    "pollito": { "scale": 1, "anchor": [0.5, 1], "shadow": [0.5, 0.1], "headInset": 0.04 },
+    "huella": { "scale": 1, "anchor": [0.5, 0.5], "shadow": [0.4, 0.08], "headInset": 0 }
+  },
+  "layers": {
+    "bg-sky": { "parallax": 0.08, "fit": "stretch" },
+    "bg-hills": { "parallax": 0.28, "fit": "tile" },
+    "bg-farm": { "parallax": 0.55, "fit": "tile" },
+    "bg-front": { "parallax": 1.12, "fit": "tile" }
+  }
+}
