@@ -1,0 +1,8 @@
+Synthetic Spanish narration, generated specifically for Las Petu Exploradoras using the Piper es_AR-daniela-high voice.
+Voice: https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_AR/daniela/high
+Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_AR/daniela/high/MODEL_CARD
+Model training: https://huggingface.co/larcanio/piper-voices
+Training dataset: https://www.openslr.org/61/ (CC BY-SA 4.0)
+Generated recordings, as a separately distributed audio pack, are made available under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: newly synthesized game-specific Spanish scripts, rate adjusted, mono MP3 encoded.
+The trained model is not distributed with the browser game.
