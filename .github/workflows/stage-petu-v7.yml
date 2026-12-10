@@ -1,0 +1,58 @@
+name: Stage verified HD v7 static preview
+on:
+  push:
+    branches: ['release/hd-v7-static']
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruct and verify the approved static delta
+        run: |
+          cat .preview-transfer/part-00 .preview-transfer/part-01 .preview-transfer/part-02 > /tmp/petu-release.zip
+          echo '2036aea0c3ed075046f40263e27e0b85a1bd299efb6ffd46d207527e376b5c89  /tmp/petu-release.zip' | sha256sum -c -
+          python - <<'PY'
+          import zipfile, hashlib, json, pathlib, shutil
+          root=pathlib.Path.cwd().resolve()
+          revision=root/"revision-hd-v7"
+          allowed=("art/","assets/","fonts/","voice/")
+          def validate(name):
+              p=pathlib.PurePosixPath(name)
+              assert not p.is_absolute() and ".." not in p.parts and "\\" not in name, name
+              assert name in ("index.html","favicon.svg",".nojekyll") or name.startswith(allowed),name
+          with zipfile.ZipFile("/tmp/petu-release.zip") as z:
+              manifest=json.loads(z.read("__petu_release_manifest.json"))
+              assert len(manifest)==208,len(manifest)
+              for name in manifest: validate(name)
+              for name in z.namelist():
+                  if name=="__petu_release_manifest.json": continue
+                  validate(name)
+                  data=z.read(name)
+                  assert hashlib.sha256(data).hexdigest()==manifest[name],name
+                  p=root/name
+                  p.parent.mkdir(parents=True,exist_ok=True)
+                  p.write_bytes(data)
+              for name,expected in manifest.items():
+                  source=root/name
+                  assert source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest()==expected,name
+                  dest=revision/name
+                  dest.parent.mkdir(parents=True,exist_ok=True)
+                  shutil.copyfile(source,dest)
+              voice=json.loads((root/"voice/index.json").read_text())
+              assert len(voice["clips"])==151
+              assert all((root/"voice"/clip["file"]).is_file() for clip in voice["clips"].values())
+              assert sum((root/n).stat().st_size for n in manifest)<5000000
+              print("Verified all",len(manifest),"static files and",len(voice["clips"]),"Spanish clips")
+          PY
+      - name: Commit exact static tree without staging resources
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .preview-transfer
+          git rm .github/workflows/stage-petu-v7.yml
+          git add -f index.html art assets fonts voice revision-hd-v7 favicon.svg
+          git commit -m 'Stage verified HD v7 landscape and 151 narration clips'
+          git push origin HEAD:refs/heads/release/hd-v7-static
