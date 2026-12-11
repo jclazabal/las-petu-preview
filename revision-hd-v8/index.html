@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#6EC8FF" />
+    <title>Las Petu Exploradoras</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <style>html,body{background:#6ec8ff;height:100%;margin:0;font-family:Trebuchet MS,Arial Rounded MT Bold,sans-serif}#loader{z-index:50;background:linear-gradient(#7ed4ff,#ffe7b8);flex-direction:column;justify-content:center;align-items:center;gap:18px;transition:opacity .4s;display:flex;position:fixed;inset:0}#loader.hide{opacity:0;pointer-events:none}#loader .cloud{width:140px;height:auto;animation:1.4s ease-in-out infinite bob}#loader p{color:#4a2e22;margin:0;font-size:28px;font-weight:700}#load-track{background:#fff;border-radius:999px;width:min(280px,70vw);height:22px;overflow:hidden;box-shadow:0 4px #f0d7a8}#load-bar{border-radius:inherit;background:#ffd15c;width:0%;height:100%}#load-pct{color:#7a5648;margin:0;font-size:20px;font-weight:700}#load-error{color:#a33b32;min-height:1.2em;font-weight:700}@keyframes bob{50%{transform:translateY(-10px)}}</style>
+    <script type="module" crossorigin src="./assets/index-CsZc2qpa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-sUCd7Vi-.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="loader" role="status" aria-live="polite">
+        <svg class="cloud" viewBox="0 0 240 160" aria-hidden="true">
+          <ellipse cx="78" cy="96" rx="46" ry="34" fill="#d5e6f4"/>
+          <ellipse cx="124" cy="78" rx="60" ry="46" fill="#d5e6f4"/>
+          <ellipse cx="76" cy="90" rx="42" ry="30" fill="#fff"/>
+          <ellipse cx="122" cy="70" rx="56" ry="42" fill="#fff"/>
+          <ellipse cx="174" cy="92" rx="40" ry="28" fill="#fff"/>
+          <ellipse cx="104" cy="84" rx="8" ry="10" fill="#fff"/>
+          <ellipse cx="140" cy="84" rx="8" ry="10" fill="#fff"/>
+          <circle cx="106" cy="88" r="4" fill="#4a3428"/>
+          <circle cx="142" cy="88" r="4" fill="#4a3428"/>
+          <path d="M112 104c6 8 16 8 22 0" fill="none" stroke="#e07a84" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <p>Preparando la granja…</p>
+        <div id="load-track"><div id="load-bar"></div></div>
+        <p id="load-pct">0%</p>
+        <p id="load-error"></p>
+      </div>
+      <div id="game"></div>
+      <div id="ui"></div>
+    </div>
+    <noscript><p style="padding:24px;font-size:24px">Las Petu Exploradoras necesita JavaScript para jugar.</p></noscript>
+  </body>
+</html>
