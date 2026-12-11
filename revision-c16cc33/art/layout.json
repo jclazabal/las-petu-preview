@@ -1,0 +1,121 @@
+{
+ "sizes": {
+  "sophia": [
+   479,
+   784
+  ],
+  "camila": [
+   418,
+   724
+  ],
+  "gallina": [
+   378,
+   524
+  ],
+  "pato": [
+   335,
+   524
+  ],
+  "cerdo": [
+   494,
+   524
+  ],
+  "oveja": [
+   449,
+   524
+  ],
+  "vaca": [
+   530,
+   524
+  ],
+  "caballo": [
+   418,
+   524
+  ],
+  "sophia-front": [
+   458,
+   804
+  ],
+  "camila-front": [
+   410,
+   744
+  ],
+  "nubi": [
+   704,
+   602
+  ],
+  "grisu": [
+   784,
+   611
+  ],
+  "huella-gallina": [
+   208,
+   272
+  ],
+  "huella-pato": [
+   221,
+   272
+  ],
+  "huella-cerdo": [
+   199,
+   272
+  ],
+  "huella-oveja": [
+   154,
+   272
+  ],
+  "huella-vaca": [
+   246,
+   272
+  ],
+  "huella-caballo": [
+   212,
+   272
+  ],
+  "sticker-frame": [
+   916,
+   1011
+  ],
+  "bg-sky": [
+   2400,
+   1350
+  ],
+  "bg-hills": [
+   2400,
+   492
+  ],
+  "bg-farm": [
+   2312,
+   581
+  ],
+  "bg-front": [
+   2400,
+   670
+  ]
+ },
+ "frame": {
+  "frame": [
+   2400,
+   1350
+  ],
+  "layers": {
+   "bg-sky": {
+    "x": 0,
+    "y": 0
+   },
+   "bg-hills": {
+    "x": 0,
+    "y": 500
+   },
+   "bg-farm": {
+    "x": 44,
+    "y": 378
+   },
+   "bg-front": {
+    "x": 0,
+    "y": 680
+   }
+  },
+  "note": "x,y = suggested top-left position inside a 2400x1350 frame (back to front: bg-sky, bg-hills, bg-farm, bg-front). Move layers freely for parallax; hills/front are full width (2400) and can be mirror-tiled horizontally."
+ }
+}

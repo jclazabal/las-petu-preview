@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "voice": "Piper Daniela (es-AR) high",
+  "clips": {
+    "1": {
+      "file": "6b86b273ff34fce19d6b.mp3",
+      "seconds": 0.441
+    },
+    "1 de 3 huevos en la cesta.": {
+      "file": "094bc5f57e1613a0c41a.mp3",
+      "seconds": 1.579
+    },
+    "1 de 4 huevos en la cesta.": {
+      "file": "cd50c42558a762ff57cb.mp3",
+      "seconds": 1.544
+    },
+    "1 de 5 huevos en la cesta.": {
+      "file": "3504933667b0193531f8.mp3",
+      "seconds": 1.556
+    },
+    "10": {
+      "file": "4a44dc15364204a80fe8.mp3",
+      "seconds": 0.476
+    },
+    "2": {
+      "file": "d4735e3a265e16eee03f.mp3",
+      "seconds": 0.511
+    },
+    "2 de 3 huevos en la cesta.": {
+      "file": "b068cd93c6fe3cec6cc8.mp3",
+      "seconds": 1.556
+    },
+    "2 de 4 huevos en la cesta.": {
+      "file": "d8dc3b80dcff95ce3788.mp3",
+      "seconds": 1.637
+    },
+    "2 de 5 huevos en la cesta.": {
+      "file": "1c40d63304a77030fb5e.mp3",
+      "seconds": 1.649
+    },
+    "3": {
+      "file": "4e07408562bedb8b60ce.mp3",
+      "seconds": 0.511
+    },
+    "3 de 3 huevos en la cesta.": {
+      "file": "35dc9a267a22aa66e936.mp3",
+      "seconds": 1.556
+    },
+    "3 de 4 huevos en la cesta.": {
+      "file": "b11a343604e4bb81977a.mp3",
+      "seconds": 1.614
+    },
+    "3 de 5 huevos en la cesta.": {
+      "file": "23e6f4672247fce703b3.mp3",
+      "seconds": 1.625
+    },
+    "4": {
+      "file": "4b227777d4dd1fc61c6f.mp3",
+      "seconds": 0.488
+    },
+    "4 de 4 huevos en la cesta.": {
+      "file": "dc411364e4e9a9a8b891.mp3",
+      "seconds": 1.718
+    },
+    "4 de 5 huevos en la cesta.": {
+      "file": "1392eeb68a247ee003fd.mp3",
+      "seconds": 1.741
+    },
+    "5": {
+      "file": "ef2d127de37b942baad0.mp3",
+      "seconds": 0.557
+    },
+    "5 de 5 huevos en la cesta.": {
+      "file": "c53b272250c21f96ae2e.mp3",
+      "seconds": 1.707
+    },
+    "6": {
+      "file": "e7f6c011776e8db7cd33.mp3",
+      "seconds": 0.488
+    },
+    "7": {
+      "file": "7902699be42c8a8e46fb.mp3",
+      "seconds": 0.546
+    },
+    "8": {
+      "file": "2c624232cdd221771294.mp3",
+      "seconds": 0.43
+    },
+    "9": {
+      "file": "19581e27de7ced00ff1c.mp3",
+      "seconds": 0.476
+    },
+    "Busca el heno, hierba seca.": {
+      "file": "5135593476e92d3b6e9b.mp3",
+      "seconds": 1.451
+    },
+    "Busca el heno.": {
+      "file": "50c7f4415e04cdf74a70.mp3",
+      "seconds": 0.813
+    },
+    "Busca el pasto verde.": {
+      "file": "45b671b6eb0b235029ce.mp3",
+      "seconds": 1.184
+    },
+    "Busca la gota de agua.": {
+      "file": "243291497c7052f585d0.mp3",
+      "seconds": 1.184
+    },
+    "Busca las verduras.": {
+      "file": "1f70a5eb67ce8a5bcd4f.mp3",
+      "seconds": 1.103
+    },
+    "Busca los granos.": {
+      "file": "5fc164edfcbd4ae03489.mp3",
+      "seconds": 1.091
+    },
+    "Busca y cuenta los huevos del gallinero.": {
+      "file": "9436e9f7743756b970ba.mp3",
+      "seconds": 1.916
+    },
+    "Cuando está lista, recoge la verdura.": {
+      "file": "5e4538f15fff41fae1f1.mp3",
+      "seconds": 1.962
+    },
+    "Elige comida adecuada para cada animal.": {
+      "file": "d1ff774dd804ad40df67.mp3",
+      "seconds": 1.95
+    },
+    "Encuentra objetos siguiendo pistas.": {
+      "file": "a3cf2876a11906d22df2.mp3",
+      "seconds": 1.858
+    },
+    "Encuentra: Bota": {
+      "file": "475b893aedb8d0ebd987.mp3",
+      "seconds": 1.115
+    },
+    "Encuentra: Campana": {
+      "file": "60f17e4b5cda0acfc12b.mp3",
+      "seconds": 1.173
+    },
+    "Encuentra: Corazón": {
+      "file": "2df67cde8f9037a429a7.mp3",
+      "seconds": 1.3
+    },
+    "Encuentra: Estrella": {
+      "file": "c24388fe65d14623c979.mp3",
+      "seconds": 1.289
+    },
+    "Encuentra: Hoja": {
+      "file": "27d5d92561e45d92245d.mp3",
+      "seconds": 1.022
+    },
+    "Encuentra: Llave": {
+      "file": "287f3aa4ba896fb931ae.mp3",
+      "seconds": 1.138
+    },
+    "Encuentra: Manzana": {
+      "file": "c2f005cab7b271e9437c.mp3",
+      "seconds": 1.265
+    },
+    "Encuentra: Pelota": {
+      "file": "afb51347ed99fe46d6b7.mp3",
+      "seconds": 1.231
+    },
+    "La semilla necesita agua. ¿Qué haces?": {
+      "file": "7ba8383d880780e360ab.mp3",
+      "seconds": 2.159
+    },
+    "Pasó el tiempo y crecieron lechugas. ¿Qué hacemos?": {
+      "file": "567bbb3fe6a03b0577d4.mp3",
+      "seconds": 2.786
+    },
+    "Pasó el tiempo y crecieron maíz. ¿Qué hacemos?": {
+      "file": "ebea710fa496c471ec8e.mp3",
+      "seconds": 2.543
+    },
+    "Pasó el tiempo y crecieron tomates. ¿Qué hacemos?": {
+      "file": "dd812a464c884485f74b.mp3",
+      "seconds": 2.949
+    },
+    "Pasó el tiempo y crecieron zanahorias. ¿Qué hacemos?": {
+      "file": "877f355d65e392d6487c.mp3",
+      "seconds": 3.088
+    },
+    "Pista: Bota": {
+      "file": "fb2e76864fc0af5f9950.mp3",
+      "seconds": 0.894
+    },
+    "Pista: Campana": {
+      "file": "3fac028706a5b7757804.mp3",
+      "seconds": 0.94
+    },
+    "Pista: Corazón": {
+      "file": "7a2c084f5ff7bd444f3c.mp3",
+      "seconds": 1.126
+    },
+    "Pista: Estrella": {
+      "file": "e7f7bd0daa37282ef4bc.mp3",
+      "seconds": 0.987
+    },
+    "Pista: Hoja": {
+      "file": "6d9f9294d206fc85e001.mp3",
+      "seconds": 0.848
+    },
+    "Pista: Llave": {
+      "file": "f6061b268b35c53eadaf.mp3",
+      "seconds": 0.94
+    },
+    "Pista: Manzana": {
+      "file": "a04415842dd3c0205ae1.mp3",
+      "seconds": 1.022
+    },
+    "Pista: Pelota": {
+      "file": "b1758daaf9854ab37f2d.mp3",
+      "seconds": 0.998
+    },
+    "Prepara la tierra para lechugas. ¿Qué va primero?": {
+      "file": "8dd6576d2f6159599a6d.mp3",
+      "seconds": 2.461
+    },
+    "Prepara la tierra para maíz. ¿Qué va primero?": {
+      "file": "f15dbf641e67c361d943.mp3",
+      "seconds": 2.357
+    },
+    "Prepara la tierra para tomates. ¿Qué va primero?": {
+      "file": "7d0ded9b08493bec637b.mp3",
+      "seconds": 2.601
+    },
+    "Prepara la tierra para zanahorias. ¿Qué va primero?": {
+      "file": "4f1768793076fe759d52.mp3",
+      "seconds": 2.624
+    },
+    "Primero colocamos la semilla en la tierra.": {
+      "file": "1a001510a1af59110c02.mp3",
+      "seconds": 2.101
+    },
+    "Recoge los huevos: 0 de 3": {
+      "file": "26a97797f7691f554619.mp3",
+      "seconds": 1.823
+    },
+    "Recoge los huevos: 0 de 4": {
+      "file": "7addae8c5bc114480931.mp3",
+      "seconds": 1.683
+    },
+    "Recoge los huevos: 0 de 5": {
+      "file": "18984d2ce93b5f0d0753.mp3",
+      "seconds": 1.741
+    },
+    "Recoge los huevos: 1 de 3": {
+      "file": "fb89da3383098170093b.mp3",
+      "seconds": 1.73
+    },
+    "Recoge los huevos: 1 de 4": {
+      "file": "5d8c9a7b4c724d41d56a.mp3",
+      "seconds": 1.66
+    },
+    "Recoge los huevos: 1 de 5": {
+      "file": "981f4e4bded9cc2e52a1.mp3",
+      "seconds": 1.672
+    },
+    "Recoge los huevos: 2 de 3": {
+      "file": "1eb340ceaa136847a168.mp3",
+      "seconds": 1.672
+    },
+    "Recoge los huevos: 2 de 4": {
+      "file": "4569e47fb35fce79b9e1.mp3",
+      "seconds": 1.765
+    },
+    "Recoge los huevos: 2 de 5": {
+      "file": "94dd68221ba89bea5efe.mp3",
+      "seconds": 1.707
+    },
+    "Recoge los huevos: 3 de 4": {
+      "file": "75230d417536df6ff977.mp3",
+      "seconds": 1.765
+    },
+    "Recoge los huevos: 3 de 5": {
+      "file": "c4b9fd0975bc289644ca.mp3",
+      "seconds": 1.649
+    },
+    "Recoge los huevos: 4 de 5": {
+      "file": "33269ef851a35b2d8f84.mp3",
+      "seconds": 1.823
+    },
+    "Siembra, riega y cosecha verduras.": {
+      "file": "a62104cb97d6f5b442cc.mp3",
+      "seconds": 1.985
+    },
+    "Toca a el caballo.": {
+      "file": "0c6a2d0d880da539d39b.mp3",
+      "seconds": 0.917
+    },
+    "Toca a el cerdo.": {
+      "file": "818b75ac21e708200b67.mp3",
+      "seconds": 0.906
+    },
+    "Toca a el pato.": {
+      "file": "77c26158e82363d27d84.mp3",
+      "seconds": 0.871
+    },
+    "Toca a la gallina.": {
+      "file": "bd5221b5ec89e5428e74.mp3",
+      "seconds": 0.906
+    },
+    "Toca a la oveja.": {
+      "file": "fa04572d6fbdaff3b673.mp3",
+      "seconds": 0.894
+    },
+    "Toca a la vaca.": {
+      "file": "1b843aa2ed8163e1f015.mp3",
+      "seconds": 0.859
+    },
+    "Toca un animal.": {
+      "file": "f000c752972c49a1758e.mp3",
+      "seconds": 0.882
+    },
+    "Toca un huevo blanco que todavía no hayas recogido.": {
+      "file": "0174794bb5f2a6c8b085.mp3",
+      "seconds": 2.322
+    },
+    "¡Bienvenida a La Granja! Toca los animales y completa tus aventuras.": {
+      "file": "227510816f65d552d18a.mp3",
+      "seconds": 3.564
+    },
+    "¡Casi! Escucha la pregunta y prueba otra opción.": {
+      "file": "6f5fd2c58508aadfb403.mp3",
+      "seconds": 2.798
+    },
+    "¡El caballo ya tiene heno!": {
+      "file": "7014c66e6f568eccb8f9.mp3",
+      "seconds": 1.289
+    },
+    "¡El cerdo tiene verduras!": {
+      "file": "e0125b82975d22cdb6e4.mp3",
+      "seconds": 1.382
+    },
+    "¡Encontraste bota!": {
+      "file": "126e9e9bae5d7d6a2c8c.mp3",
+      "seconds": 1.161
+    },
+    "¡Encontraste campana!": {
+      "file": "cc844facbb8dd539d59d.mp3",
+      "seconds": 1.231
+    },
+    "¡Encontraste corazón!": {
+      "file": "9a173886765e2e949de2.mp3",
+      "seconds": 1.393
+    },
+    "¡Encontraste estrella!": {
+      "file": "ce4dcddf4ad8ca4fa7de.mp3",
+      "seconds": 1.265
+    },
+    "¡Encontraste hoja!": {
+      "file": "0628a7d87a41e91d0a83.mp3",
+      "seconds": 1.138
+    },
+    "¡Encontraste llave!": {
+      "file": "83256b3641bd0cea7d89.mp3",
+      "seconds": 1.126
+    },
+    "¡Encontraste manzana!": {
+      "file": "c9cd91a84d8aede3618e.mp3",
+      "seconds": 1.289
+    },
+    "¡Encontraste pelota!": {
+      "file": "354e16328d1c420ef338.mp3",
+      "seconds": 1.207
+    },
+    "¡Excelente! Cada animal necesita alimento adecuado y agua limpia.": {
+      "file": "7251a3648179a506ff37.mp3",
+      "seconds": 3.506
+    },
+    "¡Excelente! Las gallinas ponen huevos. Los recogemos con cuidado.": {
+      "file": "c59e3d280901b8a6d70a.mp3",
+      "seconds": 3.68
+    },
+    "¡Excelente! Las plantas necesitan agua, luz, tierra y tiempo para crecer.": {
+      "file": "f791cb01b6bd2a30b5f6.mp3",
+      "seconds": 4.005
+    },
+    "¡Excelente! Observar formas, colores y tamaños nos ayuda a resolver problemas.": {
+      "file": "cef38b543de5a77ddb83.mp3",
+      "seconds": 4.621
+    },
+    "¡La gallina disfruta su alimento!": {
+      "file": "cc6cb67453e130c11d02.mp3",
+      "seconds": 1.73
+    },
+    "¡La oveja tiene heno!": {
+      "file": "07ea14a4474b2ff5bb2a.mp3",
+      "seconds": 1.057
+    },
+    "¡La planta crecerá con agua y luz!": {
+      "file": "d2ffb5bd5d4367f8318d.mp3",
+      "seconds": 1.788
+    },
+    "¡La vaca tiene pasto!": {
+      "file": "a097a69289f91b6a6250.mp3",
+      "seconds": 1.161
+    },
+    "¡Muy bien! Con lana podemos hacer ropa calentita.": {
+      "file": "deb5cccc74dad3cb8fd3.mp3",
+      "seconds": 2.577
+    },
+    "¡Muy bien! Con sus cuatro patas puede trotar y galopar.": {
+      "file": "063df709c8918395f043.mp3",
+      "seconds": 2.81
+    },
+    "¡Muy bien! El pollito nace de un huevo.": {
+      "file": "8afb14981ce2222993cf.mp3",
+      "seconds": 2.078
+    },
+    "¡Muy bien! El sonido de la oveja se llama balido.": {
+      "file": "2a83bb91b7bdec5c1d0e.mp3",
+      "seconds": 2.508
+    },
+    "¡Muy bien! La cría de la vaca se llama ternero o ternera.": {
+      "file": "4f0ed555f291b008af89.mp3",
+      "seconds": 2.902
+    },
+    "¡Muy bien! La lana de la oveja crece todo el tiempo, como tu pelo.": {
+      "file": "e4ecfbc925ed9ba67afc.mp3",
+      "seconds": 3.297
+    },
+    "¡Muy bien! La leche se puede usar para hacer queso.": {
+      "file": "247afbae8c9968c39a83.mp3",
+      "seconds": 2.577
+    },
+    "¡Muy bien! Las gallinas les cantan a sus pollitos cuando todavía están en el huevo.": {
+      "file": "6f73923641bc1844147d.mp3",
+      "seconds": 3.831
+    },
+    "¡Muy bien! Las gallinas tienen dos patas.": {
+      "file": "425f63821884eff04124.mp3",
+      "seconds": 2.194
+    },
+    "¡Muy bien! Las vacas eligen mejores amigas y se quedan juntas.": {
+      "file": "a71c20600c55ff5d7bfb.mp3",
+      "seconds": 3.135
+    },
+    "¡Muy bien! Los caballos pueden dormirse de pie.": {
+      "file": "8d96bb32f0cdc0a2e959.mp3",
+      "seconds": 2.415
+    },
+    "¡Muy bien! Los cerdos caminan con cuatro patas.": {
+      "file": "f0bc292d735ec82e1df8.mp3",
+      "seconds": 2.624
+    },
+    "¡Muy bien! Los cerdos son muy listos y les gusta jugar.": {
+      "file": "83cb3599643e34dd2975.mp3",
+      "seconds": 2.694
+    },
+    "¡Muy bien! Los patitos saben nadar desde el primer día.": {
+      "file": "cc015e100cd4efb220ac.mp3",
+      "seconds": 2.775
+    },
+    "¡Muy bien! Sus patas palmeadas le ayudan a nadar.": {
+      "file": "c5e0ecb867580cf3bb59.mp3",
+      "seconds": 2.45
+    },
+    "¡Muy bien! ¡C de caballo y de Camila!": {
+      "file": "5c470c234ee80dc53e7c.mp3",
+      "seconds": 1.904
+    },
+    "¡Muy bien! ¡C de cerdo y de casa!": {
+      "file": "ceb46c6380ac31c9e9fa.mp3",
+      "seconds": 1.753
+    },
+    "¡Muy bien! ¡P de pato! También de pluma.": {
+      "file": "aa291e022cb2067aca6b.mp3",
+      "seconds": 2.334
+    },
+    "¡Semilla sembrada!": {
+      "file": "7d22935cf61586b5197b.mp3",
+      "seconds": 1.08
+    },
+    "¡Tú puedes! Toca los pollitos para contarlos.": {
+      "file": "7adc2d5055c1a2903296.mp3",
+      "seconds": 2.426
+    },
+    "¡Verdura en la cesta!": {
+      "file": "301d311d0a8152e74258.mp3",
+      "seconds": 1.103
+    },
+    "¿Con qué letra empieza caballo?": {
+      "file": "0b4d21f9ae34998ef726.mp3",
+      "seconds": 1.556
+    },
+    "¿Con qué letra empieza cerdo?": {
+      "file": "453d22c960a0cd275544.mp3",
+      "seconds": 1.498
+    },
+    "¿Con qué letra empieza oveja?": {
+      "file": "12e3ccc3aff575d053c3.mp3",
+      "seconds": 1.474
+    },
+    "¿Con qué letra empieza pato?": {
+      "file": "b58ac37093405c94e3f6.mp3",
+      "seconds": 1.393
+    },
+    "¿Con qué letra empieza vaca?": {
+      "file": "ad6861755326e175827d.mp3",
+      "seconds": 1.358
+    },
+    "¿Cuántas patas tiene el caballo?": {
+      "file": "b279cd4607193cf76a07.mp3",
+      "seconds": 1.416
+    },
+    "¿Cuántas patas tiene el cerdo?": {
+      "file": "262d308f7fdda5414a5a.mp3",
+      "seconds": 1.324
+    },
+    "¿Cuántas patas tiene la gallina?": {
+      "file": "28adcb949504f290e46d.mp3",
+      "seconds": 1.44
+    },
+    "¿Cuántos pollitos hay?": {
+      "file": "48059fca0d8ce20a0889.mp3",
+      "seconds": 1.149
+    },
+    "¿Cómo se llama la cría de la vaca?": {
+      "file": "fc2e24c826a0a13c69d5.mp3",
+      "seconds": 1.637
+    },
+    "¿De quién es esta huella?": {
+      "file": "4533ea7f145500f09495.mp3",
+      "seconds": 1.138
+    },
+    "¿De qué color es el cerdo?": {
+      "file": "97b0d0772811aeac6e48.mp3",
+      "seconds": 1.254
+    },
+    "¿Dónde nada el pato?": {
+      "file": "3d6122faa6496a09b549.mp3",
+      "seconds": 0.975
+    },
+    "¿Quién sale del huevo?": {
+      "file": "7bb5f69f34d5d56df57b.mp3",
+      "seconds": 0.998
+    },
+    "¿Qué alimento le damos al caballo?": {
+      "file": "8cdbc05c77b42ec726c5.mp3",
+      "seconds": 1.707
+    },
+    "¿Qué alimento le damos al cerdo?": {
+      "file": "9f1e5359bb1db04f6fb6.mp3",
+      "seconds": 1.567
+    },
+    "¿Qué alimento le damos al gallina?": {
+      "file": "335b58407d0362bf7f99.mp3",
+      "seconds": 1.614
+    },
+    "¿Qué alimento le damos al oveja?": {
+      "file": "29f290bd44dd4d68ddc5.mp3",
+      "seconds": 1.533
+    },
+    "¿Qué alimento le damos al vaca?": {
+      "file": "eed6896a89d02b3eb367.mp3",
+      "seconds": 1.521
+    },
+    "¿Qué alimento nos da la vaca?": {
+      "file": "e22dd03a9f3116b9a9e2.mp3",
+      "seconds": 1.324
+    },
+    "¿Qué animal nos da lana?": {
+      "file": "bc91458743af328be35f.mp3",
+      "seconds": 1.08
+    },
+    "¿Qué objeto será? Abre una cerradura.": {
+      "file": "3fdaf12c562d032cfac1.mp3",
+      "seconds": 2.183
+    },
+    "¿Qué objeto será? Crece en una planta.": {
+      "file": "232dca17aac64dd637f4.mp3",
+      "seconds": 2.125
+    },
+    "¿Qué objeto será? Es redonda y rueda.": {
+      "file": "dca84ead80c34a27d5c5.mp3",
+      "seconds": 1.939
+    },
+    "¿Qué objeto será? Es una fruta roja.": {
+      "file": "a936f12f80e1a3c37da8.mp3",
+      "seconds": 2.241
+    },
+    "¿Qué objeto será? Protege tus pies.": {
+      "file": "f82cab572c310c8c8462.mp3",
+      "seconds": 1.892
+    },
+    "¿Qué objeto será? Representa el cariño.": {
+      "file": "995c05aa441cf0b5bda7.mp3",
+      "seconds": 2.09
+    },
+    "¿Qué objeto será? Suena cuando la mueves.": {
+      "file": "e6cd4be44f604ee20c35.mp3",
+      "seconds": 2.171
+    },
+    "¿Qué objeto será? Tiene cinco puntas.": {
+      "file": "00812892e2c9137cae13.mp3",
+      "seconds": 2.113
+    },
+    "¿Qué sonido hace el pato?": {
+      "file": "98a6b3dfb31e1faef2be.mp3",
+      "seconds": 1.219
+    },
+    "¿Qué sonido hace la oveja?": {
+      "file": "96bdb0e4ae4b6cf3f04a.mp3",
+      "seconds": 1.312
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320">
+  <!-- Nubi, nube dulce. -->
+  <g fill="#D5E6F4">
+    <ellipse cx="78" cy="96" rx="48" ry="36"/>
+    <ellipse cx="124" cy="78" rx="62" ry="48"/>
+    <ellipse cx="176" cy="98" rx="46" ry="34"/>
+  </g>
+  <ellipse cx="76" cy="90" rx="44" ry="32" fill="#FFFFFF"/>
+  <ellipse cx="122" cy="70" rx="58" ry="44" fill="#FFFEFF"/>
+  <ellipse cx="174" cy="92" rx="42" ry="30" fill="#FFFFFF"/>
+  <ellipse cx="104" cy="78" rx="16" ry="10" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="92" cy="96" rx="10" ry="6" fill="#F6B2A8" opacity="0.85"/>
+  <ellipse cx="150" cy="96" rx="10" ry="6" fill="#F6B2A8" opacity="0.85"/>
+  <ellipse cx="104" cy="84" rx="10" ry="12" fill="#FFFCFA"/>
+  <ellipse cx="142" cy="84" rx="10" ry="12" fill="#FFFCFA"/>
+  <circle cx="106" cy="88" r="5.5" fill="#4A3428"/>
+  <circle cx="144" cy="88" r="5.5" fill="#4A3428"/>
+  <circle cx="108" cy="85" r="2" fill="#FFFFFF"/>
+  <circle cx="146" cy="85" r="2" fill="#FFFFFF"/>
+  <path d="M112 104c6 10 18 10 24 0" fill="none" stroke="#E07A84" stroke-width="4" stroke-linecap="round"/>
+</svg>
